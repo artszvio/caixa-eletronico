@@ -15,7 +15,7 @@ public class BalanceInquiry extends Transaction {
         Screen screen = getScreen() ;
 
         // obtém o saldo disponível da conta envolvida
-        double aviableBalance = bankDatabase.getTotalBalance(getAccountNumber()) ;
+        double aviableBalance = bankDatabase.getAvaliableBalance(getAccountNumber()) ;
 
         //obtém o saldo total da conta envolvida
         double totalBalance = bankDatabase.getTotalBalance(getAccountNumber()) ;
